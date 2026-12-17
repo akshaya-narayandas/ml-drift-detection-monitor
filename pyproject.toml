@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-drift-detection-monitor"
+version = "0.1.0"
+description = "Reference-vs-current ML feature drift detection (PSI, KS, mean shift, categorical shift) using only the Python standard library"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+keywords = ["ml-monitoring", "data-drift", "psi", "kolmogorov-smirnov", "feature-drift"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["drift_monitor*"]
